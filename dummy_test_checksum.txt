@@ -1,0 +1,20 @@
+CHECKSUM SHA-256 - dummy_test.kres
+Setelah diekstrak, hash tiap file harus sama dengan daftar ini.
+Windows (PowerShell, jalankan di folder hasil ekstrak):
+  Get-ChildItem -Recurse -File | Get-FileHash -Algorithm SHA256 | Select Hash,Path
+
+Total: 12 file, 5083921 byte. Folder kosong yang harus ikut muncul: dummy_test/folder_kosong
+
+SHA-256                                                               Ukuran  File
+5871c16ac88018e88df80e778f968d42f4e1d1eb0ecc8db11ddedb2b7baf10b8     3041929  dummy_test/besar/lebih_dari_1MiB.txt
+abe51604fa1efbe2a84d9d740d426e243aa8997171c81cc6dc6eab08b95456e4      200000  dummy_test/biner/acak.bin
+d2d42a23b4df87d469b6d3db3b6a007a1af45d6d338cf74aa37eba09613e67be      210000  dummy_test/biner/campuran.bin
+6bb6aefaeaa4e19112e566b467c4301463a30b0a15b9c8248a00ed9cd8e5946b      500000  dummy_test/biner/nol.bin
+6e8efa7f30e58ce94ad0e11238b34fce645b3e915ae492931bf14e1fed04ef3c         172  dummy_test/data/konfigurasi.json
+a8c7e03b7b88af9f8176a80966cb17c92e7190386f66362b3be8055573b3637f      500375  dummy_test/data/penjualan.csv
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855           0  dummy_test/kosong/file_kosong.txt
+b2c09ee90245b303103965c52bb31a4c79373918b10ee830a3a1ed91304c1d54      327043  dummy_test/log/server.log
+559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd           1  dummy_test/satu_byte.bin
+bae150c5fa64c3838632dd9254afcf930b34311c0dbe2668685a68e320f2564d      303233  dummy_test/teks/cerita.txt
+4c4508a6eae5a02612c478abb4ed2a975ed9a9d99e89a4c8be23fa912b8bea83          18  dummy_test/teks/pendek.txt
+fbae9fb9de35faf852929963bcbf03d6239b7a0f3a3dec381934a58f3c6a64ca        1150  dummy_test/unicode/berkas é ü 日本 😀.txt
