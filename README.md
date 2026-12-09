@@ -18,8 +18,8 @@ Aplikasi kompresi file dan folder berbasis GUI, mirip 7-Zip File Manager versi m
 **Dari source:** butuh Python 3.8+ dengan Tkinter.
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/<Zephyr3005>/<EvArch>.git
+cd <EvArch>
 python evarch.py
 ```
 
@@ -36,7 +36,6 @@ Setelah kompresi atau ekstraksi selesai, muncul ringkasan ukuran, rasio, waktu, 
 ## Dokumentasi lengkap
 
 Panduan pemakaian lengkap, penjelasan algoritma, format arsip, API modul, keamanan, dan pemecahan masalah ada di [DOKUMENTASI.md](DOKUMENTASI.md).
-
 ## Keterbatasan singkat
 
 - Ditulis dengan Python murni, jadi kompresi file sangat besar terasa lambat.
