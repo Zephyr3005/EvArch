@@ -18,8 +18,8 @@ Aplikasi kompresi file dan folder berbasis GUI, mirip 7-Zip File Manager versi m
 **Dari source:** butuh Python 3.8+ dengan Tkinter.
 
 ```bash
-git clone https://github.com/<Zephyr3005>/<EvArch>.git
-cd <EvArch>
+git clone https://github.com/Zephyr3005/EvArch.git
+cd EvArch
 python evarch.py
 ```
 
